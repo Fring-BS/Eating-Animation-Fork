@@ -5,7 +5,7 @@ plugins {
 base {
         archivesName = project.archives_base_name
 }
-version = project.minecraft_version + "+" + project.mod_version
+version = "1.21.4-1.21.11" + "+" + project.mod_version
 group = project.maven_group
 
 repositories {
