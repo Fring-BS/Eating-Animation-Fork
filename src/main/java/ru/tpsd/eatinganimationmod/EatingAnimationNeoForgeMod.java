@@ -29,7 +29,7 @@ public class EatingAnimationNeoForgeMod {
                 PackType.CLIENT_RESOURCES,
                 Component.literal("Eating Animation Fork - mods support"),
                 PackSource.DEFAULT,
-                false,
+                true,
                 Pack.Position.TOP);
     }
 }
