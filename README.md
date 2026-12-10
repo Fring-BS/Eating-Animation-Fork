@@ -2,7 +2,7 @@
 
 A simple, client-side **NeoForge** mod that adds smooth 3-stage sprite animations for eating food and drinking potions in Minecraft. Watch your apple get smaller bite-by-bite, your bread tear apart, your potion bottle empty sip-by-sip — all in your hand, in the hotbar, and in the inventory.
 
-> **Unofficial fork** of the beloved [Eating Animation](https://modrinth.com/mod/eating-animation) mod by `theone_ss`, ported to NeoForge for Minecraft **26.3** using the new 1.21.4+ item model definition system. Original mod is MIT licensed; this fork is MIT licensed too. Full credit to the original author.
+> **Unofficial fork** of the beloved [Eating Animation](https://modrinth.com/mod/eating-animation) mod by `theone_ss`, ported to NeoForge for Minecraft **26.4** using the new 1.21.4+ item model definition system. Original mod is MIT licensed; this fork is MIT licensed too. Full credit to the original author.
 
 ---
 
@@ -28,13 +28,13 @@ A simple, client-side **NeoForge** mod that adds smooth 3-stage sprite animation
 - **Works everywhere** — in your hand, in the hotbar, in the inventory, and on other players. Anywhere items render, the animation plays.
 - **Pure client-side** — no server install required. Drop the jar in your `mods/` folder and you're done. Works on vanilla servers too.
 - **No performance impact** — uses Minecraft's native item model system, no tick events, no mixins, no per-frame rendering hooks.
-- **One jar, wide version support** — a single NeoForge jar covers Minecraft **26.3**.
+- **One jar, wide version support** — a single NeoForge jar covers Minecraft **26.4**.
 
 ---
 
 ## Installation
 
-1. Install [NeoForge](https://neoforged.net/) for your Minecraft version (26.3)
+1. Install [NeoForge](https://neoforged.net/) for your Minecraft version (26.4)
 2. Download **Eating Animation Fork** (NeoForge jar) and drop it in your `mods/` folder
 3. Launch Minecraft — that's it, no config needed
 
@@ -50,7 +50,7 @@ The entire animation is data-driven and lives in assets, so the NeoForge port is
 
 - The mod registers the bundled `resourcepacks/supporteatinganimation` pack through NeoForge's `AddPackFindersEvent` (client resources) with `alwaysEnabled = true`.
 - The mod is declared with `@Mod(value = "eatinganimationid", dist = Dist.CLIENT)` so it never loads on dedicated servers.
-- `neoforge.mods.toml` declares `minecraft` version range `[26.3,26.3.1)`. The item model definition format used by the assets is identical across that whole range, so one jar serves every version.
+- `neoforge.mods.toml` declares `minecraft` version range `[26.4,26.4.1)`. The item model definition format used by the assets is identical across that whole range, so one jar serves every version.
 
 ---
 
@@ -69,7 +69,7 @@ The mod jar is written to `build/libs/`. A sources jar is produced alongside it.
 ## Known issues / FAQ
 
 **Q: The mod doesn't load / shows as incompatible in MultiMC / Prism Launcher.**
-A: Make sure you downloaded the jar that matches your loader (Fabric or NeoForge) and that your Minecraft version is 26.3. The Fabric and NeoForge jars are NOT interchangeable — check the filename before installing.
+A: Make sure you downloaded the jar that matches your loader (Fabric or NeoForge) and that your Minecraft version is 26.4. The Fabric and NeoForge jars are NOT interchangeable — check the filename before installing.
 
 **Q: Does this work on servers?**
 A: Yes — it's purely client-side. You can join any vanilla server and the animations will work. The server doesn't need this mod installed.
