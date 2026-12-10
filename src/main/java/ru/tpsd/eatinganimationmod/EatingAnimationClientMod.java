@@ -17,7 +17,7 @@ public class EatingAnimationClientMod implements ClientModInitializer {
             ResourceLoader.registerBuiltinPack(
                 locate(BUNDLED_PACK_ID),
                 modContainer,
-                PackActivationType.ALWAYS_ENABLED));
+                PackActivationType.DEFAULT_ENABLED));
     }
 
     public static Identifier locate(String path) {
