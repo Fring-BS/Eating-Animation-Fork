@@ -13,9 +13,9 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLPaths;
+import net.neoforged.neoforge.client.event.tick.ClientTickEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
-import net.neoforged.neoforge.event.tick.ClientTickEvent;
 
 @Mod(value = EatingAnimationNeoForgeMod.MOD_ID, dist = Dist.CLIENT)
 public class EatingAnimationNeoForgeMod {
