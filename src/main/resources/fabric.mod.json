@@ -4,7 +4,7 @@
   "version": "${version}",
 
   "name": "Eating Animation Fork",
-  "description": "Unofficial fork of the Eating Animation mod for Minecraft 26.4. Adds simple sprite animation when you eat or drink something.",
+  "description": "Unofficial fork of the Eating Animation mod for Minecraft 26.4.1. Adds simple sprite animation when you eat or drink something.",
   "authors": [
     "theone_ss", "spusik_", "PinkGoosik", "DoctorNight1", "Fring"
   ],
